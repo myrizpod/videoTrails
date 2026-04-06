@@ -1,0 +1,18 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python (High Performance)",
+            "type": "python",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "stopOnEntry": false,
+            "logLevel": 40,
+            "subProcessDebugging": false,
+            "redirectOutput": true,
+            "showReturnValue": false
+        }
+    ]
+}
